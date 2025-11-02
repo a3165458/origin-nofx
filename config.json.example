@@ -66,6 +66,7 @@
   },
   "use_default_coins": true,
   "default_coins": [
+    // 主流币种
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
@@ -73,6 +74,41 @@
     "XRPUSDT",
     "DOGEUSDT",
     "ADAUSDT",
+    // Layer 2 和扩容方案
+    "MATICUSDT",
+    "ARBUSDT",
+    "OPUSDT",
+    "AVAXUSDT",
+    // DeFi 协议代币
+    "UNIUSDT",
+    "LINKUSDT",
+    "AAVEUSDT",
+    "ATOMUSDT",
+    "MKRUSDT",
+    "COMPUSDT",
+    // 公链和跨链
+    "DOTUSDT",
+    "LTCUSDT",
+    "ETCUSDT",
+    "TRXUSDT",
+    "NEARUSDT",
+    "APTUSDT",
+    "SUIUSDT",
+    // Meme币和热门山寨币
+    "SHIBUSDT",
+    "PEPEUSDT",
+    "WIFUSDT",
+    "FLOKIUSDT",
+    "BONKUSDT",
+    // AI概念币
+    "RENDERUSDT",
+    "FETUSDT",
+    "AGIXUSDT",
+    // 其他热门山寨币
+    "TONUSDT",
+    "INJUSDT",
+    "SEIUSDT",
+    "TIAUSDT",
     "HYPEUSDT"
   ],
   "coin_pool_api_url": "",

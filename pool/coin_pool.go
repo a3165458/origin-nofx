@@ -12,8 +12,9 @@ import (
 	"time"
 )
 
-// defaultMainstreamCoins 默认主流币种池（从配置文件读取）
+// defaultMainstreamCoins 默认币种池（包含主流币种和热门山寨币）
 var defaultMainstreamCoins = []string{
+	// 主流币种
 	"BTCUSDT",
 	"ETHUSDT",
 	"SOLUSDT",
@@ -21,6 +22,41 @@ var defaultMainstreamCoins = []string{
 	"XRPUSDT",
 	"DOGEUSDT",
 	"ADAUSDT",
+	// Layer 2 和扩容方案
+	"MATICUSDT",
+	"ARBUSDT",
+	"OPUSDT",
+	"AVAXUSDT",
+	// DeFi 协议代币
+	"UNIUSDT",
+	"LINKUSDT",
+	"AAVEUSDT",
+	"ATOMUSDT",
+	"MKRUSDT",
+	"COMPUSDT",
+	// 公链和跨链
+	"DOTUSDT",
+	"LTCUSDT",
+	"ETCUSDT",
+	"TRXUSDT",
+	"NEARUSDT",
+	"APTUSDT",
+	"SUIUSDT",
+	// Meme币和热门山寨币
+	"SHIBUSDT",
+	"PEPEUSDT",
+	"WIFUSDT",
+	"FLOKIUSDT",
+	"BONKUSDT",
+	// AI概念币
+	"RENDERUSDT",
+	"FETUSDT",
+	"AGIXUSDT",
+	// 其他热门山寨币
+	"TONUSDT",
+	"INJUSDT",
+	"SEIUSDT",
+	"TIAUSDT",
 	"HYPEUSDT",
 }
 
